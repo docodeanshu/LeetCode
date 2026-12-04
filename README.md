@@ -6,6 +6,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/docodeanshu/Leetcode/tree/master/0070-climbing-stairs) |
 | [0342-power-of-four](https://github.com/docodeanshu/Leetcode/tree/master/0342-power-of-four) |
 ## Bit Manipulation
 |  |
@@ -27,4 +28,12 @@ this is the repo where i ll be posting my solved problems in leetcode!
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/docodeanshu/Leetcode/tree/master/0020-valid-parentheses) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/docodeanshu/Leetcode/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/docodeanshu/Leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
