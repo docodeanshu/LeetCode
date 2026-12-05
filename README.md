@@ -8,6 +8,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 | ------- |
 | [0070-climbing-stairs](https://github.com/docodeanshu/Leetcode/tree/master/0070-climbing-stairs) |
 | [0342-power-of-four](https://github.com/docodeanshu/Leetcode/tree/master/0342-power-of-four) |
+| [2235-add-two-integers](https://github.com/docodeanshu/Leetcode/tree/master/2235-add-two-integers) |
 ## Bit Manipulation
 |  |
 | ------- |
