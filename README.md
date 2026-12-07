@@ -22,6 +22,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/docodeanshu/Leetcode/tree/master/0020-valid-parentheses) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/docodeanshu/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Stack
 |  |
 | ------- |
@@ -34,8 +35,13 @@ this is the repo where i ll be posting my solved problems in leetcode!
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/docodeanshu/Leetcode/tree/master/0070-climbing-stairs) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/docodeanshu/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Memoization
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/docodeanshu/Leetcode/tree/master/0070-climbing-stairs) |
+## Greedy
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/docodeanshu/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->
