@@ -11,6 +11,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 | [2235-add-two-integers](https://github.com/docodeanshu/Leetcode/tree/master/2235-add-two-integers) |
 | [2769-find-the-maximum-achievable-number](https://github.com/docodeanshu/Leetcode/tree/master/2769-find-the-maximum-achievable-number) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/docodeanshu/Leetcode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
+| [3360-stone-removal-game](https://github.com/docodeanshu/Leetcode/tree/master/3360-stone-removal-game) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/docodeanshu/Leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Bit Manipulation
 |  |
@@ -62,4 +63,8 @@ this is the repo where i ll be posting my solved problems in leetcode!
 |  |
 | ------- |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/docodeanshu/Leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
+## Simulation
+|  |
+| ------- |
+| [3360-stone-removal-game](https://github.com/docodeanshu/Leetcode/tree/master/3360-stone-removal-game) |
 <!---LeetCode Topics End-->
