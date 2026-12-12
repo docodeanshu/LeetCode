@@ -8,6 +8,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 | ------- |
 | [0070-climbing-stairs](https://github.com/docodeanshu/Leetcode/tree/master/0070-climbing-stairs) |
 | [0342-power-of-four](https://github.com/docodeanshu/Leetcode/tree/master/0342-power-of-four) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/docodeanshu/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2235-add-two-integers](https://github.com/docodeanshu/Leetcode/tree/master/2235-add-two-integers) |
 | [2769-find-the-maximum-achievable-number](https://github.com/docodeanshu/Leetcode/tree/master/2769-find-the-maximum-achievable-number) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/docodeanshu/Leetcode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
@@ -52,6 +53,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 |  |
 | ------- |
 | [1331-rank-transform-of-an-array](https://github.com/docodeanshu/Leetcode/tree/master/1331-rank-transform-of-an-array) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/docodeanshu/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -63,6 +65,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 ## Number Theory
 |  |
 | ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/docodeanshu/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/docodeanshu/Leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Simulation
 |  |
@@ -72,4 +75,12 @@ this is the repo where i ll be posting my solved problems in leetcode!
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/docodeanshu/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/docodeanshu/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/docodeanshu/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 <!---LeetCode Topics End-->
