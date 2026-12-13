@@ -26,6 +26,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/docodeanshu/Leetcode/tree/master/0020-valid-parentheses) |
+| [1108-defanging-an-ip-address](https://github.com/docodeanshu/Leetcode/tree/master/1108-defanging-an-ip-address) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/docodeanshu/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/docodeanshu/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
