@@ -8,6 +8,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 | ------- |
 | [0070-climbing-stairs](https://github.com/docodeanshu/Leetcode/tree/master/0070-climbing-stairs) |
 | [0342-power-of-four](https://github.com/docodeanshu/Leetcode/tree/master/0342-power-of-four) |
+| [0628-maximum-product-of-three-numbers](https://github.com/docodeanshu/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/docodeanshu/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2235-add-two-integers](https://github.com/docodeanshu/Leetcode/tree/master/2235-add-two-integers) |
 | [2769-find-the-maximum-achievable-number](https://github.com/docodeanshu/Leetcode/tree/master/2769-find-the-maximum-achievable-number) |
@@ -54,6 +55,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 ## Array
 |  |
 | ------- |
+| [0628-maximum-product-of-three-numbers](https://github.com/docodeanshu/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1331-rank-transform-of-an-array](https://github.com/docodeanshu/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/docodeanshu/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Hash Table
@@ -63,6 +65,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 ## Sorting
 |  |
 | ------- |
+| [0628-maximum-product-of-three-numbers](https://github.com/docodeanshu/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1331-rank-transform-of-an-array](https://github.com/docodeanshu/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [3536-maximum-product-of-two-digits](https://github.com/docodeanshu/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
 ## Number Theory
