@@ -55,12 +55,14 @@ this is the repo where i ll be posting my solved problems in leetcode!
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/docodeanshu/Leetcode/tree/master/0001-two-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/docodeanshu/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1331-rank-transform-of-an-array](https://github.com/docodeanshu/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/docodeanshu/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/docodeanshu/Leetcode/tree/master/0001-two-sum) |
 | [1331-rank-transform-of-an-array](https://github.com/docodeanshu/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 ## Sorting
 |  |
