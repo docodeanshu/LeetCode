@@ -91,4 +91,8 @@ this is the repo where i ll be posting my solved problems in leetcode!
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/docodeanshu/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Database
+|  |
+| ------- |
+| [1741-find-total-time-spent-by-each-employee](https://github.com/docodeanshu/Leetcode/tree/master/1741-find-total-time-spent-by-each-employee) |
 <!---LeetCode Topics End-->
