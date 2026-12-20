@@ -23,6 +23,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 ## Recursion
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/docodeanshu/Leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0342-power-of-four](https://github.com/docodeanshu/Leetcode/tree/master/0342-power-of-four) |
 ## String
 |  |
@@ -95,4 +96,8 @@ this is the repo where i ll be posting my solved problems in leetcode!
 |  |
 | ------- |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/docodeanshu/Leetcode/tree/master/1741-find-total-time-spent-by-each-employee) |
+## Linked List
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/docodeanshu/Leetcode/tree/master/0021-merge-two-sorted-lists) |
 <!---LeetCode Topics End-->
