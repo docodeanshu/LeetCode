@@ -57,6 +57,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/docodeanshu/Leetcode/tree/master/0001-two-sum) |
+| [0035-search-insert-position](https://github.com/docodeanshu/Leetcode/tree/master/0035-search-insert-position) |
 | [0628-maximum-product-of-three-numbers](https://github.com/docodeanshu/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1331-rank-transform-of-an-array](https://github.com/docodeanshu/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/docodeanshu/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -100,4 +101,8 @@ this is the repo where i ll be posting my solved problems in leetcode!
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/docodeanshu/Leetcode/tree/master/0021-merge-two-sorted-lists) |
+## Binary Search
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/docodeanshu/Leetcode/tree/master/0035-search-insert-position) |
 <!---LeetCode Topics End-->
