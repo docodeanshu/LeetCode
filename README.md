@@ -24,6 +24,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/docodeanshu/Leetcode/tree/master/0021-merge-two-sorted-lists) |
+| [0024-swap-nodes-in-pairs](https://github.com/docodeanshu/Leetcode/tree/master/0024-swap-nodes-in-pairs) |
 | [0342-power-of-four](https://github.com/docodeanshu/Leetcode/tree/master/0342-power-of-four) |
 ## String
 |  |
@@ -101,6 +102,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/docodeanshu/Leetcode/tree/master/0021-merge-two-sorted-lists) |
+| [0024-swap-nodes-in-pairs](https://github.com/docodeanshu/Leetcode/tree/master/0024-swap-nodes-in-pairs) |
 ## Binary Search
 |  |
 | ------- |
