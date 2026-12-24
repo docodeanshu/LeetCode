@@ -7,6 +7,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/docodeanshu/Leetcode/tree/master/0070-climbing-stairs) |
+| [0319-bulb-switcher](https://github.com/docodeanshu/Leetcode/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/docodeanshu/Leetcode/tree/master/0342-power-of-four) |
 | [0628-maximum-product-of-three-numbers](https://github.com/docodeanshu/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/docodeanshu/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -107,4 +108,8 @@ this is the repo where i ll be posting my solved problems in leetcode!
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/docodeanshu/Leetcode/tree/master/0035-search-insert-position) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/docodeanshu/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
