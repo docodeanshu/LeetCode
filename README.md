@@ -60,6 +60,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 | ------- |
 | [0001-two-sum](https://github.com/docodeanshu/Leetcode/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/docodeanshu/Leetcode/tree/master/0035-search-insert-position) |
+| [0169-majority-element](https://github.com/docodeanshu/Leetcode/tree/master/0169-majority-element) |
 | [0628-maximum-product-of-three-numbers](https://github.com/docodeanshu/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1331-rank-transform-of-an-array](https://github.com/docodeanshu/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/docodeanshu/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -67,10 +68,12 @@ this is the repo where i ll be posting my solved problems in leetcode!
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/docodeanshu/Leetcode/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/docodeanshu/Leetcode/tree/master/0169-majority-element) |
 | [1331-rank-transform-of-an-array](https://github.com/docodeanshu/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/docodeanshu/Leetcode/tree/master/0169-majority-element) |
 | [0628-maximum-product-of-three-numbers](https://github.com/docodeanshu/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1331-rank-transform-of-an-array](https://github.com/docodeanshu/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [3536-maximum-product-of-two-digits](https://github.com/docodeanshu/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
@@ -112,4 +115,16 @@ this is the repo where i ll be posting my solved problems in leetcode!
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/docodeanshu/Leetcode/tree/master/0319-bulb-switcher) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/docodeanshu/Leetcode/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/docodeanshu/Leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/docodeanshu/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
