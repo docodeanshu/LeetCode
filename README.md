@@ -17,6 +17,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 | [3360-stone-removal-game](https://github.com/docodeanshu/Leetcode/tree/master/3360-stone-removal-game) |
 | [3536-maximum-product-of-two-digits](https://github.com/docodeanshu/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/docodeanshu/Leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [3894-traffic-signal-color](https://github.com/docodeanshu/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -34,6 +35,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 | [1108-defanging-an-ip-address](https://github.com/docodeanshu/Leetcode/tree/master/1108-defanging-an-ip-address) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/docodeanshu/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/docodeanshu/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/docodeanshu/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -90,6 +92,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 | ------- |
 | [3360-stone-removal-game](https://github.com/docodeanshu/Leetcode/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/docodeanshu/Leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/docodeanshu/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
