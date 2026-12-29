@@ -134,4 +134,20 @@ this is the repo where i ll be posting my solved problems in leetcode!
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/docodeanshu/Leetcode/tree/master/0169-majority-element) |
+## Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/docodeanshu/Leetcode/tree/master/0100-same-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/docodeanshu/Leetcode/tree/master/0100-same-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/docodeanshu/Leetcode/tree/master/0100-same-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/docodeanshu/Leetcode/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
