@@ -33,6 +33,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 | ------- |
 | [0020-valid-parentheses](https://github.com/docodeanshu/Leetcode/tree/master/0020-valid-parentheses) |
 | [1108-defanging-an-ip-address](https://github.com/docodeanshu/Leetcode/tree/master/1108-defanging-an-ip-address) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/docodeanshu/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/docodeanshu/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/docodeanshu/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/docodeanshu/Leetcode/tree/master/3894-traffic-signal-color) |
@@ -66,6 +67,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 | [0628-maximum-product-of-three-numbers](https://github.com/docodeanshu/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1331-rank-transform-of-an-array](https://github.com/docodeanshu/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/docodeanshu/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/docodeanshu/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/docodeanshu/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
@@ -73,6 +75,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 | [0001-two-sum](https://github.com/docodeanshu/Leetcode/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/docodeanshu/Leetcode/tree/master/0169-majority-element) |
 | [1331-rank-transform-of-an-array](https://github.com/docodeanshu/Leetcode/tree/master/1331-rank-transform-of-an-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/docodeanshu/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/docodeanshu/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
@@ -130,6 +133,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/docodeanshu/Leetcode/tree/master/0169-majority-element) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/docodeanshu/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
