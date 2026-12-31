@@ -6,6 +6,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/docodeanshu/Leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/docodeanshu/Leetcode/tree/master/0070-climbing-stairs) |
 | [0319-bulb-switcher](https://github.com/docodeanshu/Leetcode/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/docodeanshu/Leetcode/tree/master/0342-power-of-four) |
@@ -121,6 +122,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/docodeanshu/Leetcode/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/docodeanshu/Leetcode/tree/master/0069-sqrtx) |
 ## Brainteaser
 |  |
 | ------- |
@@ -154,4 +156,8 @@ this is the repo where i ll be posting my solved problems in leetcode!
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/docodeanshu/Leetcode/tree/master/0100-same-tree) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/docodeanshu/Leetcode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
