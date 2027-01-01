@@ -65,6 +65,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 | [0001-two-sum](https://github.com/docodeanshu/Leetcode/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/docodeanshu/Leetcode/tree/master/0035-search-insert-position) |
 | [0169-majority-element](https://github.com/docodeanshu/Leetcode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/docodeanshu/Leetcode/tree/master/0217-contains-duplicate) |
 | [0628-maximum-product-of-three-numbers](https://github.com/docodeanshu/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1331-rank-transform-of-an-array](https://github.com/docodeanshu/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/docodeanshu/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -75,6 +76,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 | ------- |
 | [0001-two-sum](https://github.com/docodeanshu/Leetcode/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/docodeanshu/Leetcode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/docodeanshu/Leetcode/tree/master/0217-contains-duplicate) |
 | [1331-rank-transform-of-an-array](https://github.com/docodeanshu/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/docodeanshu/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/docodeanshu/Leetcode/tree/master/3842-toggle-light-bulbs) |
@@ -82,6 +84,7 @@ this is the repo where i ll be posting my solved problems in leetcode!
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/docodeanshu/Leetcode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/docodeanshu/Leetcode/tree/master/0217-contains-duplicate) |
 | [0628-maximum-product-of-three-numbers](https://github.com/docodeanshu/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1331-rank-transform-of-an-array](https://github.com/docodeanshu/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [3536-maximum-product-of-two-digits](https://github.com/docodeanshu/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
